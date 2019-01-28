@@ -8,7 +8,7 @@ The issues for github repository https://github.com/jensmaurer/papers help proce
 # Processing guidelines
 - If a paper will not be dealt with, assign it to the corresponding incubator group or assign a milestone further in the future.
 - If a paper is waiting for updates from the author in a future mailing, de-assign the milestone. (The import of the future mailing will automatically assign the milestone for the next meeting.)
-- If a paper is approved for a plenary straw poll (by CWG or LWG), assign the label "straw_poll". For papers that need approval by both CWG and LWG, do so only after both groups have approved the paper, and the moving subgroup has been identified. De-assign the label of the "other" subgroup.
+- If a paper is approved for a plenary straw poll (by CWG or LWG), assign the label "straw_poll". For papers that need approval by both CWG and LWG, do so only after both groups have approved the paper, and the moving subgroup has been identified. De-assign the label of the "other" subgroup. Consider using a suitable project or project column to indicate (local) approval.
 
 # Tips for searching relevant papers
 - Papers assigned to EWG, on the agenda for the next meeting: "label:lwg milestone:2019-02"
