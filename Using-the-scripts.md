@@ -1,5 +1,7 @@
 # Import papers
 
+Note: Importing papers of a post-meeting mailing needs extra care, because their milestone will be bumped to the next meeting even for plenary-approved papers.
+
 Check that `parse-papers.pl` uses the next milestone.
 
 Then, import an entire mailing by
