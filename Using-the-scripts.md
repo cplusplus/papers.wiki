@@ -2,11 +2,26 @@
 
 Note: Importing papers of a post-meeting mailing needs extra care, because their milestone will be bumped to the next meeting even for plenary-approved papers.
 
-Check that `parse-papers.pl` uses the next milestone.
+Check that `parse-papers.pl` uses the next milestone (see variable definition at the top of the script).
 
 Then, import an entire mailing by
 ```
 ./parse-papers.pl <  2019-06/2019-06-pre-Cologne.htm
+```
+
+For a post-meeting mailing, first import the mailing without bumping milestones by
+```
+./parse-papers.pl -noms <  2019-08/2019-08-post-Cologne.htm
+```
+
+Then, close all plenary-approved papers with a corresponding comment (in line 40, change to the right date):
+```
+./parse-sd1.pl < 2019-08/sd-1.htm
+```
+
+Finally, import the post-meeting mailing again, bumping milestones (milestones of closed issues are never modified):
+```
+./parse-papers.pl < 2019-08/2019-08-post-Cologne.htm
 ```
 
 You can stop and restart the processing as many times as you wish; the script is idempotent.
