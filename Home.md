@@ -1,4 +1,4 @@
-The issues for github repository https://github.com/jensmaurer/papers help processing papers submitted to ISO/IEC JTC1 SC22 WG21.
+The issues for github repository https://github.com/cplusplus/papers help processing papers submitted to ISO/IEC JTC1 SC22 WG21.
 
 # General organization
 - Labels indicate subgroup assignments.  Upon initial import, a paper has the labels specified by the paper author.  De-assign and re-assign labels as the paper progresses.  In general, simultaneous assignment to both CWG and EWG or both LWG and LEWG does not make sense.
