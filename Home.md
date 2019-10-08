@@ -15,4 +15,4 @@ The issues for github repository https://github.com/jensmaurer/papers help proce
 - Papers assigned to LEWG, waiting for an update from the author: "label:lewg no:milestone"
 - Papers assigned to CWG, not yet processed by chair/scheduling helper: "label:cwg no:project"
 - Papers targeted for plenary straw poll, to be moved by LWG: "label:lwg label:straw_poll"
-- Papers not assigned to any subgroup: "no:label" (use label "all" for informational papers not requiring subgroup or WG21 action)
+- Papers not assigned to any subgroup: "no:label" (use label "info" for informational papers not requiring subgroup or WG21 action)
