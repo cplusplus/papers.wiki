@@ -1,5 +1,7 @@
 # Library Evolution Chairing
 
+*Author:* @brycelelbach
+
 ## Chairing Theory
 
 ### Decision Making Drives Discussion
