@@ -206,6 +206,10 @@ For simultaneous discussion of multiple papers or subjects without a specific pa
    * Include links for all relevant papers and their GitHub issues.
    * Either name the wiki page after one key paper or give it a descriptive name for the topic.
 
+`__SUMMARY:__` should be a few sentences summarizing the discussion.
+
+`__OUTCOME:__` should be a summary of the consensus of the room: decisions, guidance, feedback, etc. See templates below.
+
 ```
 # ISO C++ Library Evolution Telecon
 
@@ -244,28 +248,32 @@ __End:__ HOUR:MINUTE
 
 __SUMMARY:__ 
 
-__CONSENSUS:__
-
+__OUTCOME:__
 ```
 
-### Guidance Templates
+### Outcome Templates
+
+#### Decline to Pursue
+
+When this outcome is used the GitHub issue should be closed.
 
 ```
-__CONSENSUS: We will not pursue PNNNNRM (<FEATURE>) or this problem space.__
+__OUTCOME: We will not pursue PNNNNRM (<FEATURE>).__
 ```
 
-```
-__CONSENSUS: We will not pursue PNNNNRM (<FEATURE>).__
-```
+#### Needs Revision
+
+When this outcome is used the GitHub issue(s) should be tagged "needs-revision".
 
 ```
-__CONSENSUS: Library Evolution sends PNNNNRM (<FEATURE>), with the guidance below, to GGG, for SHIP.__
+__OUTCOME: Bring a revision of PNNNNRM (<FEATURE>), with the guidance below, to Library Evolution for further review.__
 ```
 
-```
-__CONSENSUS: Bring a revision of PNNNNRM (<FEATURE>), with the guidance below, to Library Evolution for further direction review.__
-```
+#### Forward
+
+When this outcome is used the GitHub issue(s) should have the "LEWG" tag removed and the "GGG" tag added.
 
 ```
-__CONSENSUS: Bring a revision of PNNNNRM (<FEATURE>), with the guidance below, to Library Evolution for further design review.__
+__OUTCOME: Library Evolution sends PNNNNRM (<FEATURE>), with the guidance below, to GGG, for SHIP.__
 ```
+
