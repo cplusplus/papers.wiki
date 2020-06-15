@@ -1,5 +1,3 @@
-# Library Evolution Chairing
-
 *Author:* @brycelelbach
 
 ## Chairing Theory
