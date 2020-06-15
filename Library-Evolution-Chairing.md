@@ -2,7 +2,7 @@
 
 ## Chairing Theory
 
-### Decision Making Drives Discussion
+### Discussion Drives Decision Making
 
 Your role as chair is to ensure that we efficiently use our time to make clear, concise and actionable decisions. "Decision" here is a broad term that encompasses design selection, feedback, guidance, requests to investigate or explore.
 
