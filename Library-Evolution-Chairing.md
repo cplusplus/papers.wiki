@@ -42,7 +42,8 @@ You must also ensure that records are kept. Minutes must be taken, and the ident
 0. Make an agenda.
 0. Assign each agenda item a time budget.
 0. Ensure each agenda item has a champion.
-0. Distribute the agenda.
+0. Distribute a draft agenda at least two weeks ahead of time.
+0. Send a reminder about the meeting 24 to 48 hours before the meeting.
 
 ### Start-of-Meeting Checklist
 
@@ -70,6 +71,7 @@ You must also ensure that records are kept. Minutes must be taken, and the ident
 ### Post-Meeting Checklist
 
 0. Acquire the minutes from the minute taker.
+0. Finalize chair notes.
 0. Create a wiki page for the discussion (see templates below).
 0. Post the attendance, minutes, and chair notes to the wiki.
 0. Update the relevant GitHub issues. The issues must be either closed or marked with the "needs-revision" tag unless the outcome of the discussion was inconclusive and the same topic needs to be discussed again without any new information.
