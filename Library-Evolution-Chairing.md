@@ -51,6 +51,7 @@ You must also ensure that records are kept. Minutes must be taken, and the ident
 0. For face-to-face meetings, record attendance.
 0. Record the agenda, date, time, and minute taker identity.
 0. Ensure you have sufficient quorum (# of attendees + relevant stakeholders).
+0. Remind everyone about the Code of Conduct.
 
 ### Polling Checklist
 
@@ -218,7 +219,7 @@ For simultaneous discussion of multiple papers or subjects without a specific pa
 
 ## Agenda
 
-   * 
+   * Code of Conduct reminder.
 
 ## PNNNNRM: DESCRIPTION
 
