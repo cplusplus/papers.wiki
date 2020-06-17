@@ -35,6 +35,10 @@ It is also your job to summarize the decisions made by the room. This is more nu
 
 You must also ensure that records are kept. Minutes must be taken, and the identity of the minute taker must be clear. Polls and attendance must be recorded with double-entry bookkeeping (you and the minute taker should separately record each). Summaries and outcomes must be posted on the wiki, on the GitHub for the work item, and if applicable on mailing lists.
 
+## Aim for "approval by committee" and not "design by committee"
+
+Problems should be discovered and explored during meetings, but resist the temptation to spend time _solving_ the problems during the meeting.  Ensure the authors and the room have the information needed to make forward progress, but give the author the opportunity to unite the decisions into a cohesive design.
+
 ## Checklists
 
 ### Pre-Meeting Checklist
