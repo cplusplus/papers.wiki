@@ -101,6 +101,7 @@ __POLL:__
 
 |Strongly For|Weakly For|Neutral|Weakly Against|Strongly Against|
 |-|-|-|-|-|
+| | | | | |
 
 __Attendance:__ 
 
@@ -116,6 +117,7 @@ __POLL:__ (vote for all the options you find acceptable, vote as many times as y
 
 |Options|Votes|
 |-|-|
+| | |
 
 __Attendance:__ 
 
@@ -131,6 +133,7 @@ __POLL: Send PNNNNRM (<FEATURE>) to LEWG for C++XY, with priority PP.__
 
 |Strongly For|Weakly For|Neutral|Weakly Against|Strongly Against|
 |-|-|-|-|-|
+| | | | | |
 
 __Attendance:__ 
 
@@ -146,6 +149,7 @@ __POLL: We should promise more committee time to pursuing <FEATURE>, knowing tha
 
 |Strongly For|Weakly For|Neutral|Weakly Against|Strongly Against|
 |-|-|-|-|-|
+| | | | | |
 
 __Attendance:__ 
 
