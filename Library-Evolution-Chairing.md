@@ -230,6 +230,7 @@ For simultaneous discussion of multiple papers or subjects without a specific pa
 ## Agenda
 
    * Code of Conduct reminder.
+   * Find minute taker.
 
 ## PNNNNRM: DESCRIPTION
 
