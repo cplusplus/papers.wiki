@@ -191,7 +191,7 @@ INSERT MINUTES HERE
 
 __POLL: Example poll wording.__
 
-|Strongly Favor|Weakly Favor|Neutral|Weakly Against|Strongly Against|
+|Strongly For|Weakly For|Neutral|Weakly Against|Strongly Against|
 |-|-|-|-|-|
 | | | | | |
 
@@ -286,4 +286,5 @@ When this outcome is used the GitHub issue(s) should have the "LEWG" tag removed
 ```
 __OUTCOME: Library Evolution sends PNNNNRM (<FEATURE>), with the guidance below, to GGG, for SHIP.__
 ```
+
 
